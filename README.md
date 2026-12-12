@@ -1,5 +1,5 @@
 # Simple-TTS-Mic
-A Simple lightweight Text to speech microphone made in python in one file
+A Simple lightweight open source Text to speech microphone made in python in one file
 
 
 TTS Mic setup guide
