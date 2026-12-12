@@ -1,5 +1,7 @@
 # Simple-TTS-Mic
-A Simple Text to speech microphone
+A Simple lightweight Text to speech microphone made in python in one file
+
+
 TTS Mic setup guide
 1. get the virtual mic V
 • download VAC Lite for free here: https://vac.muzychenko.net/en/download.htm
